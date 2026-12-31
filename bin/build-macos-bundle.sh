@@ -13,6 +13,6 @@ build="$1"
 
 testing="${0%/*}/.."
 
-"$testing"/Tsunagari/bin/build-macos-bundle.sh "$build" testing \
-                                               'Tsunagari Engine' data \
-                                               testing.world
+"$testing"/carob/bin/build-macos-bundle.sh "$build" testing \
+                                           Carob data \
+                                           testing.world
