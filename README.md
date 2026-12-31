@@ -97,7 +97,8 @@ Build the application bundle/install to bin:
 
 ```bash
 # macOS
-carob/scripts/build-bundle-debug.sh
+script/build-macos-app.sh build  # build/Carob.app
+script/build-macos-dmg.sh build  # build/Carob.dmg
 ```
 
 ```bash
@@ -109,7 +110,7 @@ cp build-debug/carob bin/
 
 #### Using a GUI file manager
 
-On macOS, open `Carob.app` in Finder.
+On macOS, open `build/Carob.app` in Finder.
 
 On Ubuntu, open `bin/carob` in Files.
 
@@ -117,7 +118,7 @@ On Ubuntu, open `bin/carob` in Files.
 
 ```bash
 # macOS
-Carob.app/Contents/MacOS/Carob
+build/Carob.app/Contents/MacOS/Carob
 ```
 
 ```bash
@@ -132,7 +133,7 @@ From the root directory:
 
 ```bash
 # macOS
-lldb Carob.app/Contents/MacOS/Carob
+lldb build/Carob.app/Contents/MacOS/Carob
 ```
 
 ```bash
