@@ -13,6 +13,6 @@ build="$1"
 
 testing="${0%/*}/.."
 
-"$testing"/carob/bin/build-macos-bundle.sh "$build" testing \
-                                           Carob data \
-                                           testing.world
+"$testing"/carob/script/build-macos-bundle.sh "$build" testing \
+                                              Carob data \
+                                              testing.world
